@@ -1,0 +1,2 @@
+MPS-RTMPose contains Swift/Metal source recovered from Fabric (BSD-3-Clause).
+RTMDet, RTMPose and CSPNeXt architectures and pretrained checkpoint sources originate in OpenMMLab's MMDetection and MMPose projects (Apache-2.0). See Tools/ModelConversion/README.md for checkpoint and config provenance. Retain upstream notices when redistributing models. No upstream endorsement is implied.
